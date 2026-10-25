@@ -29,8 +29,47 @@ or navigate the historical conference pages for videos of the talks.
 
 # Publications
 
-For a list of publications, see appropriate section on LinkedIn.
-https://www.linkedin.com/in/philip-reames/
+CodeHint: Dynamic and Interactive Synthesis of Code Snippets
+Joel Galenson, Philip Reames, Rastislav Bodik, Björn Hartmann, Koushik Sen
+International Conference on Software Engineering (ICSE) 2014, Hyderabad, India, pp. 653-663
+https://doi.org/10.1145/2568225.2568250
+
+Towards Hinted Collection: Annotations for decreasing garbage collector pause times
+Philip Reames, George Necula
+International Symposium on Memory Management
+http://philipreames.com/publications/ismm2013-hinted-collection.html
+PDF: http://philipreames.com/publications/isera-ready.pdf
+https://doi.org/10.1145/2464157.2464158
+
+Hinted Collection
+Philip Reames
+Master's thesis, University of California Berkeley, May 2013
+(also UC Berkeley EECS Tech Report EECS-2013
+http://philipreames.com/publications/ms-thesis.html
+PDF: http://philipreames.com/publications/re
+Tech report: http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-93.html
+
+GPUs as an Opportunity for Offloading Garbage Collection
+Martin Maas, Philip Reames, Jeffrey Morlan, oseph, John Kubiatowicz
+International Symposium on Memory Management (ISMM) 2012, Beijing, China
+http://philipreames.com/publications/ismm201
+PDF: http://philipreames.com/publications/ismm2012-gpugc-final.pdf
+https://doi.org/10.1145/2258996.2259002
+
+A Hint in the Right Direction: Interactive Synthesis with Partial Dynamic Specifications
+Joel Galenson, Philip Reames, Rastislav Bodik, Koushik Sen
+UC Berkeley ParLab manuscript, 2012 (precursor to CodeHint)
+https://web.archive.org/web/20240430050149/https://parlab.eecs.berkeley.edu/sites/all/parlab/files/A%20Hint%20in%20the%20right%20Direction-%20Bodik,%20Sen.pdf
+
+A Hypervisor for Embedded Computing
+Philip Reames, Ellick M. Chan, Francis M. David, Jeffrey Carlyle, Roy H. Campbell
+University of Illinois at Urbana-Champaign technical report, 2008
+https://www.academia.edu/69279095/A_Hypervisor_for_Embedded_Computing
+
+Improving dependability by revisiting operating system design
+Francis M. David, Jeffrey C. Carlyle, Ellick M. Chan, Philip A. Reames, Roy H. Campbell
+Workshop on Hot Topics in System Dependability (HotDep) 2007
+https://dl.acm.org/doi/10.5555/1323140.1323141
 
 # Professional Service
 
